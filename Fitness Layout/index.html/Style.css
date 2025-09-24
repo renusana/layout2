@@ -1,0 +1,285 @@
+body {
+    box-sizing: border-box !important;
+    margin: 5px;
+    padding: 0;
+    font-family: "Poppins", sans-serif !important;
+}
+
+.back {
+    background-color: #2e2d2d !important;
+}
+
+.date {
+    color: #EF5C0e !important;
+}
+
+.box {
+    background: #EF5C0e !important;
+}
+
+.cardback {
+    background-color: #302f2f !important;
+}
+
+.light {
+    color: #858484 !important;
+}
+
+.chart {
+    color: white !important;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #EF5C0e !important;
+    text-decoration: underline;
+}
+
+.navbar-brand:hover {
+    text-decoration: underline;
+}
+
+.hero-home {
+    position: relative;
+    background: url('../Images/hero\ home\ image.png') no-repeat center center/cover;
+    color: #fff;
+    text-align: center;
+    height: 40vh;
+}
+
+.hero-home .overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    /* dark overlay */
+    z-index: -1;
+}
+
+.hero-about {
+    position: relative;
+    background: url('../Images/hero\ about\ image.png') no-repeat center center/cover;
+    color: #fff;
+    text-align: center;
+    height: 40vh;
+}
+
+.hero-about .overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    /* dark overlay */
+    z-index: -1;
+}
+
+.hero-packages {
+    position: relative;
+    background: url('../Images/Packages\ bg.jpg') no-repeat center center/cover;
+    color: #fff;
+    text-align: center;
+    height: 40vh;
+}
+
+.hero-packages .overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    /* dark overlay */
+    z-index: -1;
+    backdrop-filter: blur(8px) !important;
+}
+
+.hero-nutrition {
+    position: relative;
+    background: url('../Images/Nutrition\ bg.webp') no-repeat center center/cover;
+    color: #fff;
+    text-align: center;
+    height: 40vh;
+}
+
+.hero-nutrition .overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    /* dark overlay */
+    z-index: -1;
+}
+
+.btn-warning:hover {
+    background-color: #ef5c0e !important;
+}
+
+.btn {
+    background-color: #ef5c0e !important;
+}
+
+.col-md-3:hover {
+    background: linear-gradient(#ee651b, rgb(54, 54, 54)) !important;
+}
+
+.Guide {
+    background: linear-gradient(#ee651b, rgb(54, 54, 54)) !important;
+}
+
+.bg-section {
+    position: relative;
+    background: url("../Images/review\ background\ image.png") no-repeat center center;
+    background-size: cover;
+    /* Responsive */
+    min-height: 400px;
+    overflow: visible;
+}
+
+.bg-section .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    backdrop-filter: blur(8px);
+    /* Applies blur only to background */
+    background-color: black;
+    /* Optional dark overlay */
+    opacity: 0.6;
+}
+
+.fade-container {
+    position: relative;
+    z-index: 2;
+}
+
+.fade-text {
+    position: relative;
+    width: 100%;
+    opacity: 0;
+    animation: fadeInOut 9s infinite;
+}
+
+.fade-text:nth-child(1) { animation-delay: 0s;}
+.fade-text:nth-child(2) { animation-delay: 3s;}
+
+
+/* Fade-in animation */
+@keyframes fadeInOut {
+    0% {opacity: 0;}
+    10% {opacity: 1;}
+    30% {opacity: 1;}
+    40% {opacity: 0;}
+    100% {opacity: 0;}
+}
+
+
+.shadow-top-left {
+    box-shadow: -15px -15px 30px 5px rgb(216, 117, 25) !important;
+    margin-top: 40px;
+    margin-left: 10px;
+}
+
+
+.vertical-text {
+    writing-mode: vertical-lr;
+    /* Make text vertical */
+    text-orientation: mixed;
+    font-weight: bold;
+    color: rgb(216, 117, 25);
+    /* Match shadow color */
+}
+
+.rotated-text {
+    transform: rotate(180deg);
+    /* rotate text 90 degrees clockwise */
+    transform-origin: left;
+    /* adjust pivot if needed */
+    font-weight: bold;
+    color: white;
+}
+
+.figure-caption-overlay {
+    position: absolute;
+    bottom: 0;
+    /* Caption at bottom of image */
+    text-align: center;
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+    background: rgba(0, 0, 0, 0.4);
+    /* semi-transparent dark background */
+    backdrop-filter: saturate(6px);
+    /* blur background only */
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+.figure-caption-overlay h5,
+.figure-caption-overlay p {
+    margin: 0;
+    color: #fff;
+    /* bright text */
+}
+
+
+/* Border styling inside content */
+.custom-border {
+    border: 7px solid #b3acaa;
+    /* Increase thickness */
+    border-radius: 12px;
+    /* Optional rounded corners */
+    padding: 15px;
+    /* Space between border and images */
+    background: #413f3f;
+    /* Optional background inside border */
+    overflow: hidden;
+}
+
+/* Slideshow container */
+.fade-slideshow {
+    position: relative;
+}
+
+.fade-slideshow img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    opacity: 0;
+    animation: fadeSlide 9s infinite;
+}
+
+/* Each image gets its own delay */
+.fade-slideshow img:nth-child(1) {
+    animation-delay: 0s;
+}
+
+.fade-slideshow img:nth-child(2) {
+    animation-delay: 3s;
+}
+
+.fade-slideshow img:nth-child(3) {
+    animation-delay: 6s;
+}
+
+/* Keyframes for fade effect */
+@keyframes fadeSlide {
+    0% {
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    30% {
+        opacity: 1;
+    }
+
+    40% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}
+
+.custom-text {
+    font-size: 11px !important;
+    text-align: start !important;
+}
